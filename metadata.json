@@ -1,0 +1,7 @@
+{
+  "name": "Royal Geospatial Archive",
+  "description": "An interactive digital exhibition showcasing the royal projects of Thailand across different regions, featuring hand-tracking interaction and AI-powered insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
